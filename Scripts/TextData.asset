@@ -1,0 +1,146 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3f2e7a2f80873949a4bb1af5e19761a, type: 3}
+  m_Name: TextData
+  m_EditorClassIdentifier: 
+  type: 0
+  TextList:
+  - id: 0
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u8FD8\u53EF\u51FA\u724C"
+    text_Eng: 'Can play '
+  - id: 1
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u6B21"
+    text_Eng: ' more hands'
+  - id: 2
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u5F53\u524D\u724C\u578B"
+    text_Eng: 'Current hand: '
+  - id: 3
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u9AD8\u724C"
+    text_Eng: HighCard
+  - id: 4
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u4E00\u5BF9"
+    text_Eng: OnePair
+  - id: 5
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u4E24\u5BF9"
+    text_Eng: TwoPairs
+  - id: 6
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u4E09\u6761"
+    text_Eng: ThreeOfAKind
+  - id: 7
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u987A\u5B50"
+    text_Eng: Straight
+  - id: 8
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u4E09\u5E26\u4E8C"
+    text_Eng: FullHouse
+  - id: 9
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u540C\u82B1"
+    text_Eng: Flush
+  - id: 10
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u56DB\u6761"
+    text_Eng: FourOfAKind
+  - id: 11
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u540C\u82B1\u987A"
+    text_Eng: StraightFlush
+  - id: 12
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u7687\u5BB6\u540C\u82B1\u987A"
+    text_Eng: RoyalFlush
+  - id: 13
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u83B7\u5F97"
+    text_Eng: 'gain '
+  - id: 14
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u70B9\u683C\u6321"
+    text_Eng: ' blocks'
+  - id: 15
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u9020\u6210"
+    text_Eng: 'deal '
+  - id: 16
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u70B9\u4F24\u5BB3"
+    text_Eng: ' damages'
+  - id: 17
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u5DF2\u8FBE\u5230\u6700\u5927\u9009\u62E9\u6570\u91CF\uFF01"
+    text_Eng: You have reached the limit of selections!
+  - id: 18
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u51FA\u724C"
+    text_Eng: Play Cards
+  - id: 19
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u6298\u65AD\u7684\u7284\u89D2<br>\u589E\u52A0\u4E00\u5F20\u624B\u724C\u4E0A\u9650"
+    text_Eng: Broken Horn<br>Increase the hand size by 1.
+  - id: 20
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u6495\u88C2\u7684\u9762\u7EB1<br>\u589E\u52A050\u751F\u547D\u4E0A\u9650"
+    text_Eng: Torn Veil<br>Increase max HP by 50.
+  - id: 21
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u7ED3\u51B0\u7684\u9501\u94FE<br>\u51CF\u5C1130\u751F\u547D\u4EE5\u589E\u52A0\u4E00\u6B21\u51FA\u724C\u673A\u4F1A"
+    text_Eng: Frozen chains<br>Lose 30 max HP to gain one additional play.
+  - id: 22
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u5145\u6EE1\u9B54\u529B\u7684\u5E03\u7247<br>\u589E\u52A05\u70B9\u653B\u51FB\u529B"
+    text_Eng: Cloth infused with magic<br>Increase attack by 5.
+  - id: 23
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u67D3\u8840\u7684\u808B\u9AA8<br>\u589E\u52A05\u70B9\u9632\u5FA1\u529B"
+    text_Eng: Blood-stained Rib<br>Increase defense by 5.
+  - id: 24
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u751F\u9508\u7684\u9563\u94D0<br>\u51CF\u5C11\u4E00\u6B21\u51FA\u724C\u673A\u4F1A\u4EE5\u589E\u52A010\u70B9\u9632\u5FA1\u53CA\u653B\u51FB\u529B"
+    text_Eng: Rusty Shackles<br>Lose one play opportunity to gain defense and attack
+      by 10.
+  - id: 25
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u6211\u7684\u5B69\u5B50\u5728\u6625\u5929\u878D\u5316\u2026\u2026\u50CF\u96EA\u4E00\u6837\u6D88\u5931\u4E86\u3002\u5982\u679C\u6625\u5929\u6C38\u8FDC\u4E0D\u4F1A\u5230\u6765\uFF0C\u60B2\u5267\u5C31\u4E0D\u4F1A\u91CD\u6F14\u3002"
+    text_Eng: "My child melted in the spring\u2026 gone like snow. If spring never
+      comes again, the tragedy will never repeat."
+  - id: 26
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u56DB\u5B63\u5FC5\u987B\u6D41\u8F6C\uFF0C\u800C\u6BCF\u4E2A\u5B63\u8282\u90FD\u6709\u6B7B\u4EA1\u4E0E\u65B0\u751F\u3002"
+    text_Eng: The seasons must turn. Every season has its death and its birth.
+  - id: 27
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u6211\u770B\u89C1\u2026\u2026\u6211\u7684\u5B69\u5B50\u5728\u96EA\u5730\u91CC\u5FAE\u7B11\u3002"
+    text_Eng: "I see\u2026 my child smiling in the snow."
+  - id: 28
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u5B89\u606F\u5427\uFF0C\u5973\u738B\u3002"
+    text_Eng: Rest now, Queen.
+  - id: 29
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u51B0\u5C01\u738B\u5EA7\u7684\u7F6A\u56DA"
+    text_Eng: 'The Sin-Prisoner of the Frozen Throne '
+  - id: 30
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u82AC\u5E03\u5C14\u6C38\u51BB\u5973\u738B"
+    text_Eng: Empress of Fimbulwinter
+  - id: 31
+    "\u529F\u80FD\u6CE8\u91CA": 
+    text: "\u5C06\u901D\u7684\u5BD2\u51AC\u4E4B\u6BCD"
+    text_Eng: The Dying Winter Mother
